@@ -1,0 +1,1663 @@
+2026-04-17 14:17:20+0900: Running with following config:
+allowResignation = true
+lagBuffer = 1.0
+logAllGTPCommunication = true
+logDir = gtp_logs
+logSearchInfo = true
+logSearchInfoForChosenMove = false
+logToStderr = false
+maxTimePondering = 60.0
+maxVisits = 500
+numSearchThreads = 6
+ponderingEnabled = false
+resignConsecTurns = 3
+resignThreshold = -0.90
+rules = tromp-taylor
+searchFactorAfterOnePass = 0.50
+searchFactorAfterTwoPass = 0.25
+searchFactorWhenWinning = 0.40
+searchFactorWhenWinningThreshold = 0.95
+
+2026-04-17 14:17:20+0900: GTP Engine starting...
+2026-04-17 14:17:20+0900: KataGo v1.16.4
+2026-04-17 14:17:20+0900: Using TrompTaylor rules initially, unless GTP/GUI overrides this
+2026-04-17 14:17:20+0900: Using 6 CPU thread(s) for search
+2026-04-17 14:17:20+0900: nnRandSeed0 = 9674963201923826128
+2026-04-17 14:17:20+0900: After dedups: nnModelFile0 = /home/david/.cache/huggingface/hub/models--Paolo626--KataGo/snapshots/e9a732905c0b0c7783f9cd0598b15489eb9bd0b6/katago-v1.14.1-opencl-windows-x64/kata1.bin.gz useFP16 auto useNHWC auto
+2026-04-17 14:17:20+0900: Initializing neural net buffer to be size 19 * 19 exactly
+2026-04-17 14:17:23+0900: Found OpenCL Platform 0: NVIDIA CUDA (NVIDIA Corporation) (OpenCL 3.0 CUDA 13.1.112)
+2026-04-17 14:17:23+0900: Found 1 device(s) on platform 0 with type CPU or GPU or Accelerator
+2026-04-17 14:17:23+0900: Found OpenCL Device 0: NVIDIA GeForce RTX 3060 (NVIDIA Corporation) (score 11000300)
+2026-04-17 14:17:23+0900: Creating context for OpenCL Platform: NVIDIA CUDA (NVIDIA Corporation) (OpenCL 3.0 CUDA 13.1.112)
+2026-04-17 14:17:23+0900: Using OpenCL Device 0: NVIDIA GeForce RTX 3060 (NVIDIA Corporation) OpenCL 3.0 CUDA (Extensions: cl_khr_global_int32_base_atomics cl_khr_global_int32_extended_atomics cl_khr_local_int32_base_atomics cl_khr_local_int32_extended_atomics cl_khr_fp64 cl_khr_3d_image_writes cl_khr_byte_addressable_store cl_khr_icd cl_khr_gl_sharing cl_nv_compiler_options cl_nv_device_attribute_query cl_nv_pragma_unroll cl_nv_copy_opts cl_nv_create_buffer cl_khr_int64_base_atomics cl_khr_int64_extended_atomics cl_khr_device_uuid cl_khr_pci_bus_info cl_khr_external_semaphore cl_khr_external_memory cl_khr_external_semaphore_opaque_fd cl_khr_external_memory_opaque_fd cl_khr_semaphore)
+2026-04-17 14:17:23+0900: Loaded tuning parameters from: /home/david/.katago/opencltuning/tune11_gpuNVIDIAGeForceRTX3060_x19_y19_c512_mv15.txt
+2026-04-17 14:17:23+0900: OpenCL backend thread 0: Model version 15
+2026-04-17 14:17:23+0900: OpenCL backend thread 0: Model name: kata1-b28c512nbt-s7168446720-d4316919285
+2026-04-17 14:17:25+0900: OpenCL backend thread 0: FP16Storage true FP16Compute false FP16TensorCores true FP16TensorCoresFor1x1 false
+2026-04-17 14:17:25+0900: Loaded neural net with nnXLen 19 nnYLen 19
+2026-04-17 14:17:25+0900: Initializing board with boardXSize 19 boardYSize 19
+2026-04-17 14:17:25+0900: Loaded config /home/david/katago-temp/default_gtp.cfg
+2026-04-17 14:17:25+0900: Loaded model /home/david/.cache/huggingface/hub/models--Paolo626--KataGo/snapshots/e9a732905c0b0c7783f9cd0598b15489eb9bd0b6/katago-v1.14.1-opencl-windows-x64/kata1.bin.gz
+2026-04-17 14:17:25+0900: Model name: kata1-b28c512nbt-s7168446720-d4316919285
+2026-04-17 14:17:25+0900: GTP ready, beginning main protocol loop
+2026-04-17 14:17:25+0900: Controller: boardsize 19
+2026-04-17 14:17:25+0900: = 
+2026-04-17 14:17:25+0900: Controller: komi 6.5
+2026-04-17 14:17:25+0900: = 
+2026-04-17 14:17:25+0900: Controller: clear_board
+2026-04-17 14:17:25+0900: = 
+2026-04-17 14:17:25+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:17:25+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:17:25+0900: Controller: genmove black
+2026-04-17 14:17:27+0900: MoveNum: 0 HASH: CDCBC1F514D7E680FACD226074256633
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . . . . . . . . . . . . . @ . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . . . . . . . . . . . . . . . . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 2.27599
+Root visits: 505
+New playouts: 505
+NN rows: 376
+NN batches: 127
+NN avg batch size: 2.96063
+PV: Q16 D4 D16 Q4 R3 R4 Q3 P4 O3 R17 R16 Q17 P16
+Tree:
+: T  14.55c W  14.39c S   0.28c ( +0.6 L  +0.2) N     505  --  Q16 D4 D16 Q4 R3 R4 Q3
+---Black(^)---
+Q16 : T  15.32c W  15.06c S   0.33c ( +0.7 L  +0.2) LCB   14.86c P 18.80% WF 1433.2 PSV    1428 N     425  --  Q16 D4 D16 Q4 R3 R4 Q3 P4
+R16 : T  13.55c W  13.92c S   0.21c ( +0.5 L  +0.1) LCB   11.57c P  1.31% WF  87.5 PSV      10 N      27  --  R16 D16 D4 Q4 O17
+Q15 : T  12.27c W  12.54c S   0.04c ( +0.4 L  -0.1) LCB    3.40c P  0.68% WF  29.0 PSV       3 N       9  --  Q15 D16 Q17 Q4
+R15 : T  10.71c W  10.71c S  -0.00c ( +0.3 L  -0.1) LCB -339.29c P  0.65% WF   2.9 PSV       2 N       1  --  R15
+R17 : T  10.08c W  10.23c S  -0.15c ( +0.2 L  -0.1) LCB -339.92c P  0.41% WF   3.0 PSV       1 N       1  --  R17
+R14 : T   1.52c W   2.30c S  -0.77c ( -0.4 L  -0.3) LCB -348.48c P  0.03% WF   2.5 PSV       0 N       1  --  R14
+Q13 : T  -1.41c W  -0.54c S  -0.87c ( -0.5 L  -0.5) LCB -351.41c P  0.02% WF   2.5 PSV       0 N       1  --  Q13
+Q14 : T  -0.36c W   0.48c S  -0.85c ( -0.5 L  -0.5) LCB -350.36c P  0.02% WF   2.5 PSV       0 N       1  --  Q14
+Q10 : T  -1.19c W  -0.37c S  -0.82c ( -0.5 L  -0.5) LCB -351.19c P  0.02% WF   2.4 PSV       0 N       1  --  Q10
+R12 : T  -2.13c W  -1.19c S  -0.94c ( -0.6 L  -0.5) LCB -352.13c P  0.02% WF   2.3 PSV       0 N       1  --  R12
+
+2026-04-17 14:17:27+0900: = Q16
+2026-04-17 14:17:27+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:17:27+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:17:27+0900: Controller: genmove white
+2026-04-17 14:17:28+0900: MoveNum: 1 HASH: D787FAD66281F76731DCD9C1B3387463
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . . . . . . . . . . . . . X1. . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . @ . . . . . . . . . . . . . . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 1.05791
+Root visits: 505
+New playouts: 197
+NN rows: 181
+NN batches: 61
+NN avg batch size: 2.96721
+PV: D4 Q4 D16 F17 R3 Q3 R4 Q5 S6 C14 D14 D13
+Tree:
+: T -14.75c W -14.75c S  -0.20c ( -0.7 L  -0.2) N     505  --  D4 Q4 D16 F17 R3 Q3 R4
+---White(^)---
+D4  : T -14.34c W -14.41c S  -0.18c ( -0.6 L  -0.2) LCB  -14.95c P 32.22% WF 1155.6 PSV    1151 N     341  --  D4 Q4 D16 F17 R3 Q3 R4 Q5
+D16 : T -15.27c W -15.25c S  -0.23c ( -0.7 L  -0.2) LCB  -15.94c P 24.38% WF 508.9 PSV     262 N     153  --  D16 D4 Q4 C17 D17 C16 C14 C15
+C4  : T -18.79c W -17.20c S  -0.43c ( -0.9 L  -0.4) LCB -167.91c P  1.56% WF   6.5 PSV       4 N       2  --  C4 Q4
+C3  : T -22.66c W -20.97c S  -0.77c ( -1.2 L  -0.7) LCB -171.65c P  1.87% WF   6.3 PSV       3 N       2  --  C3 C16
+C16 : T -19.20c W -17.96c S  -0.52c ( -1.0 L  -0.5) LCB -168.32c P  1.27% WF   6.5 PSV       3 N       2  --  C16 Q4
+C17 : T -23.08c W -21.32c S  -0.80c ( -1.3 L  -0.7) LCB -172.06c P  1.88% WF   6.2 PSV       2 N       2  --  C17 Q3
+D17 : T -20.72c W -18.85c S  -0.58c ( -1.0 L  -0.5) LCB -170.03c P  1.31% WF   6.4 PSV       2 N       2  --  D17 D4
+
+2026-04-17 14:17:28+0900: = D4
+2026-04-17 14:17:29+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:17:29+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:17:29+0900: Controller: genmove black
+2026-04-17 14:17:31+0900: MoveNum: 2 HASH: B248EA89FABF13234D0CA990126373BE
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . . . . . . . . . . . . . X1. . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . O2. . . . . . . . . . . @ . . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 1.56254
+Root visits: 505
+New playouts: 297
+NN rows: 266
+NN batches: 90
+NN avg batch size: 2.95556
+PV: Q4 D16 F17 R3 Q3 R4 Q5 S6 C14 D14 D13 E14 C16 C17 C15 D17 J17 D11 E13 H16
+Tree:
+: T  14.55c W  14.39c S   0.22c ( +0.6 L  +0.2) N     505  --  Q4 D16 F17 R3 Q3 R4 Q5
+---Black(^)---
+Q4  : T  14.80c W  14.59c S   0.24c ( +0.7 L  +0.2) LCB   14.11c P 25.00% WF 934.6 PSV     932 N     280  --  Q4 D16 F17 R3 Q3 R4 Q5 S6
+C3  : T  14.13c W  14.09c S   0.18c ( +0.6 L  +0.2) LCB   13.19c P 22.25% WF 474.3 PSV     301 N     143  --  C3 D3 C4 D5 C5 C6 B6 D16
+F3  : T  15.11c W  14.65c S   0.25c ( +0.7 L  +0.2) LCB   13.71c P  2.68% WF 185.4 PSV     185 N      57  --  F3 D16 Q4 R17 Q17 R16 Q15 S14
+Q3  : T  13.37c W  13.94c S   0.19c ( +0.6 L  +0.2) LCB    5.93c P  2.19% WF  33.6 PSV      17 N      10  --  Q3 D16 C3 D3 C4 D5
+R4  : T  12.62c W  13.05c S   0.10c ( +0.5 L  +0.2) LCB  -15.39c P  2.31% WF  16.9 PSV      12 N       5  --  R4 D16 C3 D3
+P4  : T  12.68c W  12.86c S  -0.00c ( +0.4 L  +0.0) LCB  -61.43c P  1.05% WF   9.9 PSV       5 N       3  --  P4 D16
+Q5  : T  12.49c W  13.02c S   0.07c ( +0.5 L  +0.1) LCB -136.81c P  1.08% WF   6.6 PSV       5 N       2  --  Q5 D16
+P3  : T  13.72c W  13.70c S   0.02c ( +0.4 L  +0.1) LCB -336.28c P  0.50% WF   3.2 PSV       4 N       1  --  P3
+R14 : T  10.44c W  10.68c S  -0.24c ( +0.2 L  -0.1) LCB -339.56c P  0.77% WF   3.1 PSV       2 N       1  --  R14
+R5  : T  11.47c W  11.52c S  -0.06c ( +0.4 L  +0.1) LCB -338.53c P  0.54% WF   3.1 PSV       2 N       1  --  R5
+
+2026-04-17 14:17:31+0900: = Q4
+2026-04-17 14:17:31+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:17:31+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:17:31+0900: Controller: genmove white
+2026-04-17 14:17:32+0900: MoveNum: 3 HASH: F2FB6A1B9EADCB69B51B5BF34560E526
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . @ . . . . . . . . . . . X1. . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . O2. . . . . . . . . . . X3. . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 1.31432
+Root visits: 505
+New playouts: 225
+NN rows: 225
+NN batches: 76
+NN avg batch size: 2.96053
+PV: D16 F17 E17 F16 D14 C3 D3 C4 D5 B6 R6 O3
+Tree:
+: T -14.80c W -14.55c S  -0.22c ( -0.7 L  -0.2) N     505  --  D16 F17 E17 F16 D14 C3 D3
+---White(^)---
+D16 : T -14.70c W -14.46c S  -0.21c ( -0.7 L  -0.2) LCB  -15.25c P 79.35% WF 1617.4 PSV    1617 N     490  --  D16 F17 E17 F16 D14 C3 D3 C4
+D17 : T -17.78c W -17.07c S  -0.41c ( -0.9 L  -0.3) LCB  -28.94c P  6.13% WF  26.5 PSV      23 N       8  --  D17 C3 C4 D3 E4 F3
+C16 : T -18.21c W -17.75c S  -0.38c ( -0.8 L  -0.3) LCB  -61.14c P  3.72% WF  13.2 PSV      12 N       4  --  C16 E17 R3
+C17 : T -20.51c W -19.94c S  -0.56c ( -1.0 L  -0.6) LCB -370.51c P  1.66% WF   3.2 PSV       3 N       1  --  C17
+R3  : T -22.05c W -22.79c S  -0.51c ( -1.0 L  -0.4) LCB -372.05c P  0.78% WF   3.0 PSV       1 N       1  --  R3
+
+2026-04-17 14:17:32+0900: = D16
+2026-04-17 14:17:33+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:17:33+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:17:33+0900: Controller: genmove black
+2026-04-17 14:17:34+0900: MoveNum: 4 HASH: 4EC1C1D04B1A05D40A6606F557089ADF
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . @ . . . . . . . . . . . . .
+16 . . . O3. . . . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . O1. . . . . . . . . . . X2. . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 1.43569
+Root visits: 505
+New playouts: 249
+NN rows: 243
+NN batches: 82
+NN avg batch size: 2.96341
+PV: F17 R3 Q3 R4 Q5 R5 R6 S6 C14 F16 G16 F15 D17 G17 E17 H16
+Tree:
+: T  14.98c W  14.68c S   0.24c ( +0.7 L  +0.2) N     505  --  F17 R3 Q3 R4 Q5 R5 R6
+---Black(^)---
+F17 : T  15.48c W  15.09c S   0.27c ( +0.7 L  +0.2) LCB   14.78c P  9.14% WF 1106.7 PSV    1176 N     349  --  F17 R3 Q3 R4 Q5 R5 R6 S6
+C17 : T  13.99c W  13.84c S   0.16c ( +0.6 L  +0.2) LCB   12.98c P 31.81% WF 475.7 PSV     280 N     146  --  C17 D17 C16 D15 C14 R3 Q3 R4
+C14 : T  12.82c W  13.40c S   0.12c ( +0.6 L  +0.1) LCB   -1.71c P  2.40% WF  22.8 PSV      12 N       7  --  C14 C15 D14 F16 D10 R3
+O17 : T   9.64c W   9.84c S  -0.20c ( +0.3 L  -0.1) LCB -340.36c P  0.67% WF   3.0 PSV       1 N       1  --  O17
+R14 : T   9.37c W   9.63c S  -0.25c ( +0.2 L  -0.1) LCB -340.63c P  0.52% WF   3.0 PSV       1 N       1  --  R14
+
+2026-04-17 14:17:34+0900: = F17
+2026-04-17 14:17:35+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:17:35+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:17:35+0900: Controller: genmove white
+2026-04-17 14:17:36+0900: MoveNum: 5 HASH: 6B7276865C3C6F19C79B0CEC0D357DFE
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . @ X3. . . . . . . . . . . . .
+16 . . . O2. . . . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . O . . . . . . . . . . . X1. . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.914759
+Root visits: 505
+New playouts: 156
+NN rows: 156
+NN batches: 52
+NN avg batch size: 3
+PV: E17 F16 D14 C3 D3 C4 D5 B6 R3 Q3 R4 Q5 S6 H3 K3 H5
+Tree:
+: T -15.48c W -15.14c S  -0.25c ( -0.7 L  -0.2) N     505  --  E17 F16 D14 C3 D3 C4 D5
+---White(^)---
+E17 : T -15.00c W -14.94c S  -0.30c ( -0.8 L  -0.2) LCB  -15.96c P 25.24% WF 458.0 PSV    1057 N     141  --  E17 F16 D14 C3 D3 C4 D5 B6
+R3  : T -15.37c W -14.97c S  -0.21c ( -0.7 L  -0.2) LCB  -16.45c P 29.24% WF 597.6 PSV     597 N     205  --  R3 Q3 R4 Q5 R5 R6 S6 C14
+O3  : T -15.45c W -14.96c S  -0.20c ( -0.7 L  -0.2) LCB  -17.34c P  5.51% WF 234.0 PSV     101 N      74  --  O3 C6 R14 D14 Q6 F15 O5 F3
+R17 : T -16.83c W -16.29c S  -0.30c ( -0.8 L  -0.3) LCB  -19.13c P  8.56% WF  64.8 PSV      55 N      20  --  R17 Q17 R16 Q15 S14 C14 E14 C3
+O17 : T -15.94c W -15.33c S  -0.21c ( -0.7 L  -0.2) LCB  -19.43c P  3.03% WF  50.2 PSV      33 N      16  --  O17 C14 D14 D13 E14 C16 C17
+D14 : T -16.17c W -15.81c S  -0.36c ( -0.9 L  -0.3) LCB  -20.93c P  3.42% WF  44.3 PSV      32 N      13  --  D14 C3 C4 D3 F3
+R14 : T -16.22c W -15.97c S  -0.25c ( -0.7 L  -0.2) LCB  -21.06c P  2.84% WF  41.4 PSV      25 N      13  --  R14 C14 D14 D13 E14 C16 C17
+R6  : T -17.09c W -16.33c S  -0.28c ( -0.8 L  -0.2) LCB  -29.03c P  3.29% WF  22.4 PSV      19 N       7  --  R6 C6 O3 Q6 Q7 P6
+C14 : T -16.38c W -15.55c S  -0.26c ( -0.7 L  -0.3) LCB  -35.88c P  1.51% WF  20.2 PSV      12 N       6  --  C14 C3 C4 D3
+Q3  : T -16.71c W -15.79c S  -0.22c ( -0.7 L  -0.2) LCB -165.97c P  0.77% WF   6.6 PSV       5 N       2  --  Q3 R3
+
+2026-04-17 14:17:36+0900: = E17
+2026-04-17 14:17:36+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:17:36+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:17:36+0900: Controller: genmove black
+2026-04-17 14:17:38+0900: MoveNum: 6 HASH: B74E5DE0E58B47A02129D18AE149E9A5
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O3X2. . . . . . . . . . . . .
+16 . . . O1. @ . . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . O . . . . . . . . . . . X . . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 2.05708
+Root visits: 505
+New playouts: 364
+NN rows: 351
+NN batches: 118
+NN avg batch size: 2.97458
+PV: F16 D14 C3 D3 C4 D5 B6 J17 N17 J15 C7 O3 K3 R6 Q6
+Tree:
+: T  15.57c W  15.24c S   0.28c ( +0.8 L  +0.2) N     505  --  F16 D14 C3 D3 C4 D5 B6
+---Black(^)---
+F16 : T  15.59c W  15.26c S   0.28c ( +0.8 L  +0.2) LCB   15.04c P 95.90% WF 1586.0 PSV    1586 N     503  --  F16 D14 C3 D3 C4 D5 B6 J17
+C3  : T   3.48c W   4.20c S  -0.72c ( -0.2 L  -0.3) LCB -346.52c P  0.75% WF   2.6 PSV       0 N       1  --  C3
+
+2026-04-17 14:17:38+0900: = F16
+2026-04-17 14:17:39+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:17:39+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:17:39+0900: Controller: genmove white
+2026-04-17 14:17:39+0900: MoveNum: 7 HASH: 03F975847486135C903D3CA2C986957B
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O2X1. . . . . . . . . . . . .
+16 . . . O . X3. . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . @ . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . O . . . . . . . . . . . X . . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.0119014
+Root visits: 503
+New playouts: 0
+NN rows: 1
+NN batches: 1
+NN avg batch size: 1
+PV: D14 C3 D3 C4 D5 B6 J17 N17 J15 C7 O3 K3 R6 Q6
+Tree:
+: T -15.58c W -15.26c S  -0.26c ( -0.8 L  -0.2) N     503  --  D14 C3 D3 C4 D5 B6 J17
+---White(^)---
+D14 : T -15.55c W -15.24c S  -0.26c ( -0.8 L  -0.2) LCB  -16.10c P 87.88% WF 1572.4 PSV    1572 N     499  --  D14 C3 D3 C4 D5 B6 J17 N17
+C14 : T -19.59c W -18.07c S  -0.43c ( -1.0 L  -0.4) LCB  -93.79c P  3.33% WF  10.2 PSV       9 N       3  --  C14 C3 C4
+
+2026-04-17 14:17:39+0900: = D14
+2026-04-17 14:17:39+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:17:39+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:17:39+0900: Controller: genmove black
+2026-04-17 14:17:39+0900: MoveNum: 8 HASH: 4B7820EAE5B1B3E1EE38D28E7300709C
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O1X . . . . . . . . . . . . .
+16 . . . O . X2. . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . O3. . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . O . . . . . . . . . . . X . . .
+ 3 . . @ . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.023988
+Root visits: 500
+New playouts: 1
+NN rows: 2
+NN batches: 2
+NN avg batch size: 1
+PV: C3 D3 C4 D5 B6 J17 N17 J15 C7 O3 K3 R6 Q6
+Tree:
+: T  15.55c W  15.24c S   0.26c ( +0.8 L  +0.2) N     500  --  C3 D3 C4 D5 B6 J17 N17
+---Black(^)---
+C3  : T  15.81c W  15.43c S   0.28c ( +0.8 L  +0.2) LCB   15.26c P 60.54% WF 1447.2 PSV    1445 N     459  --  C3 D3 C4 D5 B6 J17 N17 J15
+K16 : T  12.83c W  13.48c S   0.09c ( +0.6 L  +0.2) LCB    9.77c P 12.94% WF  64.1 PSV      49 N      21  --  K16 R3 Q3 R4 R6 S6 S7 R5
+F3  : T  12.56c W  12.94c S   0.01c ( +0.6 L  +0.1) LCB   -6.93c P  3.53% WF  19.0 PSV      12 N       6  --  F3 J17 J15
+K17 : T  12.12c W  12.36c S  -0.01c ( +0.5 L  +0.0) LCB  -15.62c P  3.31% WF  16.1 PSV      10 N       5  --  K17 R3 Q3 R4
+C6  : T  12.62c W  12.65c S  -0.04c ( +0.5 L  +0.1) LCB  -15.16c P  2.98% WF  16.0 PSV      10 N       5  --  C6 K17 O17
+C12 : T  14.68c W  14.50c S   0.18c ( +0.7 L  +0.2) LCB -335.32c P  0.83% WF   3.2 PSV       4 N       1  --  C12
+O17 : T  10.54c W  10.72c S  -0.18c ( +0.4 L  +0.1) LCB -339.46c P  1.60% WF   3.2 PSV       3 N       1  --  O17
+N17 : T  10.63c W  10.77c S  -0.14c ( +0.4 L  +0.1) LCB -339.37c P  1.56% WF   3.3 PSV       3 N       1  --  N17
+
+2026-04-17 14:17:39+0900: = C3
+2026-04-17 14:17:40+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:17:40+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:17:40+0900: Controller: genmove white
+2026-04-17 14:17:40+0900: MoveNum: 9 HASH: 8BA35B62020A6FACDB463F4D944C9368
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . . . . .
+16 . . . O . X1. . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . O2. . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . O . . . . . . . . . . . X . . .
+ 3 . . X3@ . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.287313
+Root visits: 504
+New playouts: 45
+NN rows: 45
+NN batches: 18
+NN avg batch size: 2.5
+PV: D3 C4 D5 B6 J17 N17 J15 C7 O3 K3 R6 Q6
+Tree:
+: T -15.74c W -15.44c S  -0.27c ( -0.8 L  -0.2) N     504  --  D3 C4 D5 B6 J17 N17 J15
+---White(^)---
+D3  : T -15.43c W -15.18c S  -0.25c ( -0.8 L  -0.2) LCB  -16.06c P 47.93% WF 1162.2 PSV    1302 N     367  --  D3 C4 D5 B6 J17 N17 J15 C7
+C4  : T -16.57c W -16.08c S  -0.30c ( -0.9 L  -0.3) LCB  -17.58c P 43.85% WF 363.7 PSV     352 N     120  --  C4 D3 E4 F3 K17 O17 N17 N16
+R3  : T -16.58c W -16.46c S  -0.27c ( -0.8 L  -0.3) LCB  -24.21c P  2.08% WF  30.1 PSV      16 N      10  --  R3 D3 Q3 E4
+R17 : T -17.30c W -17.01c S  -0.39c ( -1.0 L  -0.4) LCB  -36.98c P  2.30% WF  18.4 PSV      12 N       6  --  R17 Q17 C4
+
+2026-04-17 14:17:40+0900: = D3
+2026-04-17 14:17:41+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:17:41+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:17:41+0900: Controller: genmove black
+2026-04-17 14:17:41+0900: MoveNum: 10 HASH: F8F27B6CEF0F35B332305304CDC05FB5
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . . . . .
+16 . . . O . X . . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . O1. . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . @ O . . . . . . . . . . . X . . .
+ 3 . . X2O3. . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.724114
+Root visits: 505
+New playouts: 138
+NN rows: 126
+NN batches: 42
+NN avg batch size: 3
+PV: C4 D5 B6 R6 O4 P5 P4 S4 K3 R17 R16
+Tree:
+: T  15.65c W  15.28c S   0.27c ( +0.8 L  +0.2) N     505  --  C4 D5 B6 R6 O4 P5 P4
+---Black(^)---
+C4  : T  15.65c W  15.29c S   0.27c ( +0.8 L  +0.2) LCB   15.01c P 98.58% WF 1575.5 PSV    1575 N     503  --  C4 D5 B6 R6 O4 P5 P4 S4
+
+2026-04-17 14:17:41+0900: = C4
+2026-04-17 14:17:42+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:17:42+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:17:42+0900: Controller: genmove white
+2026-04-17 14:17:42+0900: MoveNum: 11 HASH: 0EB8C2A421F81F25A2BF7A3DA0F6A7EB
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . . . . .
+16 . . . O . X . . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . O . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . @ . . . . . . . . . . . . . . .
+ 4 . . X3O . . . . . . . . . . . X . . .
+ 3 . . X1O2. . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.0116805
+Root visits: 503
+New playouts: 0
+NN rows: 1
+NN batches: 1
+NN avg batch size: 1
+PV: D5 B6 R6 O4 P5 P4 S4 K3 R17 R16
+Tree:
+: T -15.63c W -15.29c S  -0.26c ( -0.8 L  -0.2) N     503  --  D5 B6 R6 O4 P5 P4 S4
+---White(^)---
+D5  : T -15.42c W -15.10c S  -0.24c ( -0.8 L  -0.2) LCB  -16.09c P 78.31% WF 1410.5 PSV    1408 N     449  --  D5 B6 R6 O4 P5 P4 S4 K3
+C5  : T -17.38c W -17.01c S  -0.51c ( -1.1 L  -0.3) LCB  -19.31c P 15.19% WF 132.4 PSV      78 N      45  --  C5 B5 B6 C6 D5 B7 B4 A6
+C6  : T -18.08c W -16.99c S  -0.40c ( -1.0 L  -0.4) LCB  -29.47c P  5.08% WF  24.9 PSV      20 N       8  --  C6 B6 C7 C5
+
+2026-04-17 14:17:42+0900: = D5
+2026-04-17 14:17:42+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:17:42+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:17:42+0900: Controller: genmove black
+2026-04-17 14:17:43+0900: MoveNum: 12 HASH: 4D0732B3B1575D174742E6956550025B
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . . . . .
+16 . . . O . X . . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . O . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . @ . . . . . . . . . . . . . . . . .
+ 5 . . . O3. . . . . . . . . . . . . . .
+ 4 . . X2O . . . . . . . . . . . X . . .
+ 3 . . X O1. . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.312781
+Root visits: 505
+New playouts: 56
+NN rows: 53
+NN batches: 18
+NN avg batch size: 2.94444
+PV: B6 R6 O3 R14 O17 R4 R3
+Tree:
+: T  15.44c W  15.10c S   0.25c ( +0.8 L  +0.2) N     505  --  B6 R6 O3 R14 O17 R4 R3
+---Black(^)---
+B6  : T  15.66c W  15.29c S   0.27c ( +0.8 L  +0.2) LCB   15.01c P 74.51% WF 1428.9 PSV    1427 N     456  --  B6 R6 O3 R14 O17 R4 R3
+C5  : T  13.58c W  13.41c S   0.13c ( +0.7 L  +0.2) LCB   11.69c P 15.47% WF  95.7 PSV      77 N      30  --  C5 C6 B6 R3 Q3 R4 R6 S6
+C6  : T  13.16c W  12.90c S   0.07c ( +0.6 L  +0.1) LCB    9.63c P  8.78% WF  53.8 PSV      38 N      18  --  C6 C2 D6 R3 Q3 R4
+
+2026-04-17 14:17:43+0900: = B6
+2026-04-17 14:17:43+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:17:43+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:17:43+0900: Controller: genmove white
+2026-04-17 14:17:43+0900: MoveNum: 13 HASH: E7F3DE30B08CB80475C5D92B2DD0F171
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . . . . .
+16 . . . O . X . . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . O . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . X3. . . . . . . . . . . . . . @ . .
+ 5 . . . O2. . . . . . . . . . . . . . .
+ 4 . . X1O . . . . . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.297839
+Root visits: 504
+New playouts: 48
+NN rows: 46
+NN batches: 19
+NN avg batch size: 2.42105
+PV: R6 O3 R14 O17 R4 R3
+Tree:
+: T -15.74c W -15.36c S  -0.26c ( -0.8 L  -0.2) N     504  --  R6 O3 R14 O17 R4 R3
+---White(^)---
+R6  : T -15.11c W -14.91c S  -0.21c ( -0.8 L  -0.2) LCB  -15.98c P 17.15% WF 523.5 PSV     594 N     165  --  R6 O3 R14 O17 R4 R3
+R3  : T -16.04c W -15.20c S  -0.31c ( -0.9 L  -0.2) LCB  -18.42c P 20.80% WF 288.3 PSV     210 N      95  --  R3 Q3 R4 Q5 S6 H3 K3 H5
+O3  : T -16.68c W -16.51c S  -0.35c ( -0.9 L  -0.3) LCB  -18.03c P 21.56% WF 174.7 PSV     149 N      56  --  O3 K16 R6 Q6 Q7 P6 S5 L4
+J17 : T -15.39c W -15.10c S  -0.21c ( -0.8 L  -0.2) LCB  -16.39c P  6.05% WF 293.8 PSV     114 N      98  --  J17 N17 J15 C7 O3 K3 R6 Q6
+R17 : T -17.21c W -16.54c S  -0.38c ( -0.9 L  -0.3) LCB  -18.86c P 13.91% WF  93.6 PSV      76 N      29  --  R17 Q17 R16 R14 R15 Q15 S14 K16
+R14 : T -15.38c W -15.19c S  -0.25c ( -0.8 L  -0.2) LCB  -16.64c P  3.94% WF 144.4 PSV      75 N      44  --  R14 R15 Q14 O16 Q10 K17 M17 L16
+K17 : T -17.32c W -16.44c S  -0.36c ( -0.9 L  -0.3) LCB  -37.00c P  2.28% WF  19.4 PSV      12 N       6  --  K17 O17 R3 Q3
+K16 : T -16.80c W -16.20c S  -0.33c ( -0.9 L  -0.3) LCB  -59.66c P  1.17% WF  13.1 PSV       7 N       4  --  K16 N17 M16
+H17 : T -19.33c W -18.22c S  -0.44c ( -1.0 L  -0.4) LCB -168.46c P  1.38% WF   6.5 PSV       4 N       2  --  H17 C7
+O17 : T -18.45c W -17.16c S  -0.34c ( -0.9 L  -0.2) LCB -167.68c P  1.13% WF   6.4 PSV       4 N       2  --  O17 K16
+
+2026-04-17 14:17:43+0900: = R6
+2026-04-17 14:17:44+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:17:44+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:17:44+0900: Controller: genmove black
+2026-04-17 14:17:46+0900: MoveNum: 14 HASH: E2CE893FFD5F61FFE37FCE5DC39F6D7F
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . . . . .
+16 . . . O . X . . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . O . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . X2. . . . . . . . . . . . . . O3. .
+ 5 . . . O1. . . . . . . . . . . . . . .
+ 4 . . X O . . . . . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . @ . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 1.90773
+Root visits: 505
+New playouts: 340
+NN rows: 328
+NN batches: 110
+NN avg batch size: 2.98182
+PV: O3 R14 O17 R4 R3 S3 R5 S4 S5 Q5 S6 Q3
+Tree:
+: T  15.29c W  14.95c S   0.25c ( +0.8 L  +0.2) N     505  --  O3 R14 O17 R4 R3 S3 R5
+---Black(^)---
+O3  : T  16.16c W  15.48c S   0.30c ( +0.8 L  +0.2) LCB   15.19c P 18.98% WF 498.6 PSV     495 N     163  --  O3 R14 O17 R4 R3 S3 R5 S4
+O4  : T  15.58c W  15.07c S   0.25c ( +0.8 L  +0.2) LCB   14.50c P 13.71% WF 391.1 PSV     171 N     126  --  O4 P5 P4 S4 K3 R17 R16 Q17
+K16 : T  15.20c W  15.27c S   0.27c ( +0.8 L  +0.2) LCB   12.99c P  8.60% WF 241.5 PSV      80 N      83  --  K16 R14 O4 R17 R16 Q17
+R8  : T  15.03c W  14.72c S   0.25c ( +0.8 L  +0.2) LCB   13.67c P  8.31% WF 137.4 PSV      70 N      44  --  R8 O17 K16 R17 Q17 R16 Q15 Q18
+R5  : T  13.69c W  13.83c S   0.08c ( +0.6 L  +0.2) LCB   12.14c P 14.83% WF  96.0 PSV      69 N      31  --  R5 Q6 O4 Q10 K3 J17 O17
+J3  : T  14.22c W  13.81c S   0.17c ( +0.7 L  +0.2) LCB    8.53c P  4.25% WF  40.2 PSV      24 N      13  --  J3 R14 K16 O4
+C7  : T  13.48c W  13.20c S   0.19c ( +0.7 L  +0.2) LCB    2.32c P  3.67% WF  24.9 PSV      15 N       8  --  C7 O4 M3 O2
+N3  : T  14.35c W  14.46c S   0.19c ( +0.7 L  +0.2) LCB    0.01c P  1.92% WF  21.9 PSV      11 N       7  --  N3 R17 R16
+H3  : T  13.23c W  13.36c S   0.12c ( +0.6 L  +0.1) LCB  -14.69c P  2.08% WF  15.5 PSV       8 N       5  --  H3 O4 M3
+K17 : T  14.31c W  14.80c S   0.25c ( +0.8 L  +0.2) LCB  -14.51c P  1.37% WF  15.8 PSV       8 N       5  --  K17 R14 C17
+
+2026-04-17 14:17:46+0900: = O3
+2026-04-17 14:17:46+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:17:46+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:17:46+0900: Controller: genmove white
+2026-04-17 14:17:48+0900: MoveNum: 15 HASH: 9C94C143B695AD648C8EFDD23DC0ABFC
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . . @ . .
+16 . . . O . X . . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . O . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . X1. . . . . . . . . . . . . . O2. .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . . . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X3. . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 1.83457
+Root visits: 505
+New playouts: 342
+NN rows: 315
+NN batches: 106
+NN avg batch size: 2.9717
+PV: R14 O17 R4 R3 S3 R5 S4 S5 Q5 S6 Q3 P4 Q2 R7 R11 R15
+Tree:
+: T -16.65c W -15.93c S  -0.29c ( -0.8 L  -0.3) N     505  --  R14 O17 R4 R3 S3 R5 S4
+---White(^)---
+R14 : T -15.84c W -15.21c S  -0.24c ( -0.8 L  -0.2) LCB  -16.80c P 14.24% WF 543.7 PSV     960 N     184  --  R14 O17 R4 R3 S3 R5 S4 S5
+R17 : T -17.03c W -16.21c S  -0.32c ( -0.9 L  -0.3) LCB  -18.31c P 35.17% WF 460.4 PSV     308 N     162  --  R17 Q17 R16 R14 R15 Q15 S14 K16
+J17 : T -16.42c W -15.96c S  -0.26c ( -0.8 L  -0.3) LCB  -17.83c P 12.46% WF 211.9 PSV     181 N      71  --  J17 O17 R14 C7 J3 R5 Q6 R11
+R4  : T -18.35c W -16.65c S  -0.40c ( -0.9 L  -0.3) LCB  -22.38c P  9.20% WF  56.6 PSV      43 N      20  --  R4 R3 S3 R5 S4 S5 Q5 S6
+O17 : T -17.85c W -17.59c S  -0.38c ( -0.9 L  -0.3) LCB  -20.33c P  7.29% WF  55.6 PSV      41 N      19  --  O17 K16 Q14 P14 P13 O14 O13 N14
+K17 : T -17.81c W -16.97c S  -0.35c ( -0.9 L  -0.3) LCB  -22.25c P  4.00% WF  40.7 PSV      23 N      13  --  K17 O17 J15 C7 R4
+K16 : T -16.55c W -15.93c S  -0.30c ( -0.8 L  -0.3) LCB  -19.84c P  1.49% WF  43.8 PSV      18 N      14  --  K16 O17 R4 R3
+S4  : T -18.08c W -17.01c S  -0.42c ( -1.0 L  -0.3) LCB  -37.67c P  1.87% WF  18.3 PSV       9 N       6  --  S4 R3 Q5
+H17 : T -18.44c W -18.07c S  -0.45c ( -1.0 L  -0.3) LCB  -61.31c P  1.57% WF  12.8 PSV       7 N       4  --  H17 K17
+Q17 : T -17.18c W -16.21c S  -0.27c ( -0.8 L  -0.2) LCB  -45.42c P  0.84% WF  14.9 PSV       6 N       5  --  Q17 R17 P17 R16
+
+2026-04-17 14:17:48+0900: = R17
+2026-04-17 14:17:49+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:17:49+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:17:49+0900: Controller: genmove black
+2026-04-17 14:17:51+0900: MoveNum: 16 HASH: 074014ADC73E2ADAA4A6080031F28389
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . @ O3. .
+16 . . . O . X . . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . O . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O1. .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . . . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X2. . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 1.8908
+Root visits: 505
+New playouts: 343
+NN rows: 325
+NN batches: 109
+NN avg batch size: 2.98165
+PV: Q17 R16 R14 R15 Q15 S14 K16 H18 R5 Q6 R13 S13 R12 H16 H4 N6 C7
+Tree:
+: T  18.28c W  17.69c S   0.41c ( +1.0 L  +0.3) N     505  --  Q17 R16 R14 R15 Q15 S14 K16
+---Black(^)---
+Q17 : T  18.51c W  17.90c S   0.42c ( +1.0 L  +0.3) LCB   17.60c P 75.32% WF 1280.5 PSV    1279 N     482  --  Q17 R16 R14 R15 Q15 S14 K16 H18
+R16 : T  14.00c W  13.79c S   0.09c ( +0.7 L  +0.1) LCB   11.59c P 22.55% WF  65.1 PSV      59 N      22  --  R16 Q17 O17 O18 N18 P17 O16 P16
+
+2026-04-17 14:17:51+0900: = Q17
+2026-04-17 14:17:51+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:17:51+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:17:51+0900: Controller: genmove white
+2026-04-17 14:17:51+0900: MoveNum: 17 HASH: 73A84F659E5B6FC0D46FDEBFEEF971BC
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . X3O2. .
+16 . . . O . X . . . . . . . . . X @ . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . O . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . . . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X1. . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.220031
+Root visits: 501
+New playouts: 19
+NN rows: 20
+NN batches: 20
+NN avg batch size: 1
+PV: R16 R14 R15 Q15 S14 K16 H18 R5 Q6 R13 S13 R12 H16 H4 N6 C7
+Tree:
+: T -18.36c W -17.92c S  -0.33c ( -1.0 L  -0.4) N     501  --  R16 R14 R15 Q15 S14 K16 H18
+---White(^)---
+R16 : T -18.34c W -17.89c S  -0.33c ( -1.0 L  -0.4) LCB  -19.24c P 93.40% WF 1295.9 PSV    1296 N     492  --  R16 R14 R15 Q15 S14 K16 H18 R5
+C6  : T -20.19c W -19.54c S  -0.39c ( -1.1 L  -0.4) LCB  -29.83c P  4.83% WF  24.0 PSV      23 N       8  --  C6 B7 R16 Q15 R14
+
+2026-04-17 14:17:51+0900: = R16
+2026-04-17 14:17:52+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:17:52+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:17:52+0900: Controller: genmove black
+2026-04-17 14:17:52+0900: MoveNum: 18 HASH: D02A697B7E9BF699B1DBCD32E542E719
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . X2O1. .
+16 . . . O . X . . . . . . . . . X O3. .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . O . . . . . . . . . . . . @ . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . . . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.0913179
+Root visits: 500
+New playouts: 8
+NN rows: 8
+NN batches: 8
+NN avg batch size: 1
+PV: R14 R15 Q15 S14 K16 H18 R5 Q6 R13 S13 R12 H16 H4 N6 C7 M16
+Tree:
+: T  18.27c W  17.87c S   0.32c ( +1.0 L  +0.4) N     500  --  R14 R15 Q15 S14 K16 H18 R5
+---Black(^)---
+R14 : T  18.96c W  18.48c S   0.38c ( +1.1 L  +0.4) LCB   17.96c P 41.65% WF 1014.7 PSV    1085 N     391  --  R14 R15 Q15 S14 K16 H18 R5 Q6
+Q15 : T  15.95c W  15.80c S   0.14c ( +0.8 L  +0.2) LCB   14.27c P 56.76% WF 298.2 PSV     220 N     108  --  Q15 R14 Q14 S13 R13 R12 Q13 S14
+
+2026-04-17 14:17:52+0900: = R14
+2026-04-17 14:17:52+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:17:52+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:17:52+0900: Controller: genmove white
+2026-04-17 14:17:53+0900: MoveNum: 19 HASH: 6601329FC11496A545A39044D964859A
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . X1O . .
+16 . . . O . X . . . . . . . . . X O2. .
+15 . . . . . . . . . . . . . . . . @ . .
+14 . . . O . . . . . . . . . . . . X3. .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . . . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.594137
+Root visits: 505
+New playouts: 114
+NN rows: 102
+NN batches: 34
+NN avg batch size: 3
+PV: R15 Q15 S14 K16 H18 H3 H5 K4 H16 R5 C2
+Tree:
+: T -19.07c W -18.59c S  -0.35c ( -1.1 L  -0.4) N     505  --  R15 Q15 S14 K16 H18 H3 H5
+---White(^)---
+R15 : T -18.67c W -18.36c S  -0.33c ( -1.0 L  -0.4) LCB  -19.70c P 57.19% WF 860.7 PSV     857 N     331  --  R15 Q15 S14 K16 H18 H3 H5 K4
+S14 : T -19.87c W -19.04c S  -0.39c ( -1.1 L  -0.4) LCB  -21.91c P 39.43% WF 411.3 PSV     258 N     169  --  S14 S13 R15 Q14 Q15 P15 P16 P18
+C6  : T -20.86c W -19.88c S  -0.37c ( -1.1 L  -0.5) LCB  -63.69c P  1.91% WF  11.3 PSV       8 N       4  --  C6 B7 S14
+
+2026-04-17 14:17:53+0900: = R15
+2026-04-17 14:17:54+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:17:54+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:17:54+0900: Controller: genmove black
+2026-04-17 14:17:54+0900: MoveNum: 20 HASH: 3EA87C53A5C34B47CC6885D9BD9DE639
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . . . . . . . . . X O1. .
+15 . . . . . . . . . . . . . . . @ O3. .
+14 . . . O . . . . . . . . . . . . X2. .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . . . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.871886
+Root visits: 505
+New playouts: 174
+NN rows: 150
+NN batches: 50
+NN avg batch size: 3
+PV: Q15 S14 K16 H18 H3 H5 K4 H16 R5 Q6 R13 S13
+Tree:
+: T  19.16c W  18.65c S   0.36c ( +1.1 L  +0.4) N     505  --  Q15 S14 K16 H18 H3 H5 K4
+---Black(^)---
+Q15 : T  19.16c W  18.65c S   0.36c ( +1.1 L  +0.4) LCB   18.27c P 99.17% WF 1293.8 PSV    1294 N     504  --  Q15 S14 K16 H18 H3 H5 K4 H16
+
+2026-04-17 14:17:54+0900: = Q15
+2026-04-17 14:17:55+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:17:55+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:17:55+0900: Controller: genmove white
+2026-04-17 14:17:55+0900: MoveNum: 21 HASH: 371B6D87EF42D694BACE90DF58FB6013
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . . . . . . . . . X O . .
+15 . . . . . . . . . . . . . . . X3O2. .
+14 . . . O . . . . . . . . . . . . X1@ .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . . . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.0117909
+Root visits: 504
+New playouts: 0
+NN rows: 1
+NN batches: 1
+NN avg batch size: 1
+PV: S14 K16 H18 H3 H5 K4 H16 R5 Q6 R13 S13
+Tree:
+: T -19.14c W -18.68c S  -0.35c ( -1.1 L  -0.4) N     504  --  S14 K16 H18 H3 H5 K4 H16
+---White(^)---
+S14 : T -19.10c W -18.65c S  -0.35c ( -1.1 L  -0.4) LCB  -20.01c P 93.70% WF 1272.4 PSV    1272 N     497  --  S14 K16 H18 H3 H5 K4 H16 R5
+C6  : T -22.21c W -21.40c S  -0.46c ( -1.2 L  -0.5) LCB  -41.67c P  4.43% WF  16.8 PSV      14 N       6  --  C6 B7 S14 K16 R4
+
+2026-04-17 14:17:55+0900: = S14
+2026-04-17 14:17:55+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:17:55+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:17:55+0900: Controller: genmove black
+2026-04-17 14:17:55+0900: MoveNum: 22 HASH: 1A9C0F26833CC9856D7BA268E411CDA2
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . . . @ . . . . . X O . .
+15 . . . . . . . . . . . . . . . X2O1. .
+14 . . . O . . . . . . . . . . . . X O3.
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . . . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.0470898
+Root visits: 500
+New playouts: 3
+NN rows: 4
+NN batches: 4
+NN avg batch size: 1
+PV: K16 H18 H3 H5 K4 H16 R5 Q6 R13 S13 R12
+Tree:
+: T  19.09c W  18.64c S   0.35c ( +1.1 L  +0.4) N     500  --  K16 H18 H3 H5 K4 H16 R5
+---Black(^)---
+K16 : T  19.34c W  18.88c S   0.36c ( +1.1 L  +0.4) LCB   18.41c P 74.84% WF 1188.6 PSV    1187 N     468  --  K16 H18 H3 H5 K4 H16 R5 Q6
+K17 : T  16.59c W  16.13c S   0.16c ( +0.9 L  +0.3) LCB   13.15c P  8.74% WF  53.5 PSV      33 N      19  --  K17 R4 R3 S3 R5 S4 Q6 S5
+R5  : T  14.10c W  13.96c S  -0.00c ( +0.7 L  +0.2) LCB    2.55c P  4.81% WF  22.7 PSV      10 N       8  --  R5 K17 R18 S18 S13
+J16 : T  16.00c W  15.87c S   0.15c ( +0.9 L  +0.3) LCB  -26.90c P  1.52% WF  11.9 PSV       4 N       4  --  J16 R4 R3
+
+2026-04-17 14:17:55+0900: = K16
+2026-04-17 14:17:56+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:17:56+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:17:56+0900: Controller: genmove white
+2026-04-17 14:17:56+0900: MoveNum: 23 HASH: B50995707D69B16FCDD81722DFE56895
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . @ . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . . . X3. . . . . X O . .
+15 . . . . . . . . . . . . . . . X1O . .
+14 . . . O . . . . . . . . . . . . X O2.
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . . . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.234483
+Root visits: 503
+New playouts: 35
+NN rows: 34
+NN batches: 17
+NN avg batch size: 2
+PV: H18 H4 H16 C7 R13 Q14 R18 M16 D7 D8 C6
+Tree:
+: T -19.46c W -18.95c S  -0.36c ( -1.1 L  -0.4) N     503  --  H18 H4 H16 C7 R13 Q14 R18
+---White(^)---
+H18 : T -18.55c W -18.20c S  -0.29c ( -1.0 L  -0.4) LCB  -19.65c P 20.14% WF 712.7 PSV     757 N     279  --  H18 H4 H16 C7 R13 Q14 R18 M16
+R4  : T -20.89c W -20.12c S  -0.47c ( -1.2 L  -0.5) LCB  -22.94c P 38.73% WF 279.6 PSV     195 N     115  --  R4 R3 S3 R5 S4 Q6 S5 Q5
+R13 : T -20.07c W -19.44c S  -0.41c ( -1.1 L  -0.4) LCB  -22.38c P 24.54% WF 235.9 PSV     176 N      92  --  R13 Q14 R18 H3 H5 K4 H18 H17
+S4  : T -22.91c W -22.24c S  -0.62c ( -1.4 L  -0.5) LCB  -50.71c P  4.84% WF  14.0 PSV      14 N       5  --  S4 H3 P6
+M17 : T -20.49c W -19.72c S  -0.38c ( -1.1 L  -0.4) LCB  -34.99c P  1.73% WF  19.6 PSV      10 N       7  --  M17 M16 N16
+M16 : T -22.53c W -22.02c S  -0.57c ( -1.3 L  -0.6) LCB -171.49c P  1.28% WF   5.5 PSV       4 N       2  --  M16 R13
+C2  : T -23.50c W -20.64c S  -0.50c ( -1.2 L  -0.5) LCB -172.56c P  1.13% WF   5.7 PSV       2 N       2  --  C2 B2
+
+2026-04-17 14:17:56+0900: = H18
+2026-04-17 14:17:57+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:17:57+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:17:57+0900: Controller: genmove black
+2026-04-17 14:17:58+0900: MoveNum: 24 HASH: FA862712F24D9F3F497712B7BAC50415
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . O3. . . . . . . . . . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . . . X2. . . . . X O . .
+15 . . . . . . . . . . . . . . . X O . .
+14 . . . O . . . . . . . . . . . . X O1.
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . @ . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 1.06756
+Root visits: 505
+New playouts: 226
+NN rows: 182
+NN batches: 62
+NN avg batch size: 2.93548
+PV: H4 H16 C7 R13 Q14 R18 M16 F18 F3 C2
+Tree:
+: T  19.39c W  18.73c S   0.38c ( +1.1 L  +0.4) N     505  --  H4 H16 C7 R13 Q14 R18 M16
+---Black(^)---
+H4  : T  20.87c W  19.97c S   0.48c ( +1.2 L  +0.4) LCB   19.57c P  9.77% WF 462.2 PSV     456 N     177  --  H4 H16 C7 R13 Q14 R18 M16 F18
+H3  : T  19.54c W  18.57c S   0.37c ( +1.1 L  +0.4) LCB   18.11c P 18.52% WF 338.7 PSV     153 N     136  --  H3 H5 K4 H16 R5 Q6 R13 S13
+R5  : T  17.75c W  17.67c S   0.28c ( +1.0 L  +0.4) LCB   15.41c P 26.82% WF 174.7 PSV     105 N      70  --  R5 Q6 R13 S13 R12 H16 H4 N6
+R13 : T  19.29c W  18.31c S   0.37c ( +1.1 L  +0.3) LCB   17.15c P  9.87% WF 141.5 PSV      71 N      55  --  R13 S13 R12 H16 H4 R4 R3 S3
+F18 : T  17.62c W  17.85c S   0.28c ( +1.0 L  +0.4) LCB   13.27c P  9.18% WF  80.8 PSV      34 N      36  --  F18 H16 E13 D13 E14 E12 D15 C15
+R18 : T  16.29c W  16.73c S   0.22c ( +0.9 L  +0.3) LCB    4.50c P  4.96% WF  19.0 PSV      13 N       8  --  R18 S18 S15 Q18 S17 R19
+C7  : T  16.25c W  15.46c S   0.09c ( +0.8 L  +0.3) LCB   -3.18c P  4.16% WF  15.5 PSV      11 N       6  --  C7 J3 R5
+H17 : T  14.36c W  15.92c S   0.03c ( +0.7 L  +0.2) LCB   -0.24c P  4.62% WF  17.5 PSV       9 N       8  --  H17 J17 J16 G17 F18
+G18 : T  12.24c W  13.02c S  -0.07c ( +0.6 L  +0.1) LCB  -30.95c P  5.69% WF  10.1 PSV       8 N       4  --  G18 H16 J18
+G3  : T  17.25c W  17.19c S   0.28c ( +1.0 L  +0.4) LCB  -56.96c P  0.85% WF   8.1 PSV       2 N       3  --  G3 H16
+
+2026-04-17 14:17:58+0900: = H4
+2026-04-17 14:17:58+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:17:58+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:17:58+0900: Controller: genmove white
+2026-04-17 14:18:00+0900: MoveNum: 25 HASH: E75ED5DD266D956F0331D827114D5CAC
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . O2. . . . . . . . . . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . @ . X1. . . . . X O . .
+15 . . . . . . . . . . . . . . . X O . .
+14 . . . O . . . . . . . . . . . . X O .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . X3. . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 1.63201
+Root visits: 505
+New playouts: 328
+NN rows: 280
+NN batches: 94
+NN avg batch size: 2.97872
+PV: H16 C7 R13 Q14 R18 M16 F18 G3 D7 D8 C6 B8 E8 D9 C2 B2 E2 C1
+Tree:
+: T -20.68c W -20.01c S  -0.38c ( -1.2 L  -0.5) N     505  --  H16 C7 R13 Q14 R18 M16 F18
+---White(^)---
+H16 : T -20.01c W -19.38c S  -0.32c ( -1.1 L  -0.4) LCB  -21.22c P 34.45% WF 817.5 PSV     813 N     331  --  H16 C7 R13 Q14 R18 M16 F18 G3
+R13 : T -20.67c W -20.32c S  -0.41c ( -1.2 L  -0.5) LCB  -22.66c P 15.69% WF 255.1 PSV     173 N     109  --  R13 Q14 R18 C7 H16 M16 F18 G3
+R4  : T -25.52c W -23.83c S  -0.72c ( -1.5 L  -0.6) LCB  -29.54c P 17.53% WF  43.8 PSV      39 N      18  --  R4 R3 S3 R5 S4 Q6 S5 Q5
+F18 : T -22.94c W -21.33c S  -0.44c ( -1.2 L  -0.5) LCB  -28.51c P  7.52% WF  38.2 PSV      29 N      16  --  F18 H17 J17 G18 H16 E18 D18 F19
+S4  : T -22.49c W -21.54c S  -0.57c ( -1.4 L  -0.5) LCB  -25.94c P  5.62% WF  35.4 PSV      25 N      14  --  S4 C7 H16 R13 S13 R12 D7 D8
+C6  : T -23.21c W -23.02c S  -0.54c ( -1.3 L  -0.6) LCB  -38.10c P  3.43% WF  17.9 PSV      12 N       7  --  C6 B7 H16 C2
+J17 : T -25.40c W -24.55c S  -0.77c ( -1.5 L  -0.6) LCB  -68.39c P  3.48% WF  10.4 PSV       8 N       4  --  J17 R18 S18
+J16 : T -31.44c W -28.24c S  -1.06c ( -1.8 L  -0.8) LCB -105.74c P  3.81% WF   7.2 PSV       4 N       3  --  J16 J15 H16
+H6  : T -25.90c W -23.72c S  -0.66c ( -1.4 L  -0.6) LCB -175.29c P  1.00% WF   5.3 PSV       2 N       2  --  H6 C7
+
+2026-04-17 14:18:00+0900: = H16
+2026-04-17 14:18:00+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:18:00+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:18:00+0900: Controller: genmove black
+2026-04-17 14:18:01+0900: MoveNum: 26 HASH: 3012A162A5664552FE08FC2FEFA9CE81
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . O1. . . . . . . . . . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . O3. X . . . . . X O . .
+15 . . . . . . . . . . . . . . . X O . .
+14 . . . O . . . . . . . . . . . . X O .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . @ . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . X2. . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.963913
+Root visits: 505
+New playouts: 174
+NN rows: 164
+NN batches: 56
+NN avg batch size: 2.92857
+PV: C7 R13 Q14 R18 M16 F18 G3 F7 R5 Q6 O6 D7 D8
+Tree:
+: T  20.68c W  19.91c S   0.39c ( +1.1 L  +0.5) N     505  --  C7 R13 Q14 R18 M16 F18 G3
+---Black(^)---
+C7  : T  21.57c W  20.68c S   0.44c ( +1.2 L  +0.5) LCB   20.43c P 31.94% WF 945.0 PSV     938 N     398  --  C7 R13 Q14 R18 M16 F18 G3 F7
+R5  : T  16.94c W  16.86c S   0.16c ( +0.9 L  +0.3) LCB   13.92c P 23.41% WF  85.7 PSV      63 N      33  --  R5 Q6 R13 S13 R12 N6 C7 M16
+R18 : T  17.46c W  16.94c S   0.22c ( +1.0 L  +0.3) LCB   15.14c P 19.93% WF  71.9 PSV      59 N      28  --  R18 S18 S15 Q18 S17 R19 S16 R18
+R13 : T  18.33c W  17.87c S   0.27c ( +1.0 L  +0.3) LCB   15.67c P 15.40% WF 105.5 PSV      57 N      42  --  R13 S13 R12 R4 R3 S3 R2 Q5
+G7  : T  17.00c W  16.81c S   0.19c ( +0.9 L  +0.3) LCB -333.00c P  1.08% WF   2.5 PSV       2 N       1  --  G7
+C17 : T  14.63c W  14.67c S  -0.04c ( +0.7 L  +0.1) LCB -335.37c P  0.56% WF   2.6 PSV       1 N       1  --  C17
+
+2026-04-17 14:18:01+0900: = C7
+2026-04-17 14:18:02+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:18:02+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:18:02+0900: Controller: genmove white
+2026-04-17 14:18:03+0900: MoveNum: 27 HASH: 2FC4870D92FC34EE0F5D25B4740354F4
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . O . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . O2. X . . . . . X O . .
+15 . . . . . . . . . . . . . . . X O . .
+14 . . . O . . . . . . . . . . . . X O .
+13 . . . . . . . . . . . . . . . . @ . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . X3. . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . X1. . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.60495
+Root visits: 505
+New playouts: 107
+NN rows: 103
+NN batches: 35
+NN avg batch size: 2.94286
+PV: R13 Q14 R18 M16 F18 G3 F7 R5 Q6 O6 D7 D8 C6 B8
+Tree:
+: T -21.09c W -20.38c S  -0.36c ( -1.2 L  -0.5) N     505  --  R13 Q14 R18 M16 F18 G3 F7
+---White(^)---
+R13 : T -20.21c W -19.69c S  -0.29c ( -1.1 L  -0.5) LCB  -21.50c P 34.58% WF 814.7 PSV     809 N     355  --  R13 Q14 R18 M16 F18 G3 F7 R5
+D7  : T -23.13c W -21.95c S  -0.45c ( -1.3 L  -0.5) LCB  -25.71c P 30.62% WF 163.3 PSV     119 N      73  --  D7 D8 C6 B8 E8 D9 R13 Q14
+S4  : T -21.48c W -20.93c S  -0.45c ( -1.3 L  -0.5) LCB  -23.93c P  5.93% WF 110.0 PSV      43 N      44  --  S4 R13 S13 R12 D7 D8 C6 B8
+R4  : T -25.13c W -22.95c S  -0.67c ( -1.5 L  -0.6) LCB  -28.51c P 12.05% WF  45.0 PSV      29 N      18  --  R4 R3 S3 R5 S4 Q6 S5 Q5
+C2  : T -24.33c W -22.95c S  -0.57c ( -1.4 L  -0.6) LCB  -34.47c P  4.46% WF  20.2 PSV      12 N       8  --  C2 B2 E2 C1 R4
+H14 : T -27.21c W -24.34c S  -0.81c ( -1.6 L  -0.7) LCB -101.82c P  2.56% WF   7.4 PSV       4 N       3  --  H14 C17 C16
+M16 : T -26.59c W -25.24c S  -0.73c ( -1.5 L  -0.7) LCB -176.46c P  2.10% WF   5.1 PSV       4 N       2  --  M16 R18
+H2  : T -29.79c W -28.68c S  -1.11c ( -1.9 L  -0.8) LCB -379.79c P  1.64% WF   2.5 PSV       2 N       1  --  H2
+
+2026-04-17 14:18:03+0900: = R13
+2026-04-17 14:18:03+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:18:03+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:18:03+0900: Controller: genmove black
+2026-04-17 14:18:04+0900: MoveNum: 28 HASH: 69158D66E3147B29718682BD119B911F
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . O . . . . . . . . . . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . O1. X . . . . . X O . .
+15 . . . . . . . . . . . . . . . X O . .
+14 . . . O . . . . . . . . . . . @ X O .
+13 . . . . . . . . . . . . . . . . O3. .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . X2. . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . X . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.824826
+Root visits: 505
+New playouts: 150
+NN rows: 140
+NN batches: 48
+NN avg batch size: 2.91667
+PV: Q14 R18 M16 F18 G3 F7 R5 Q6 O6 D7 D8 C6 B8
+Tree:
+: T  19.81c W  19.40c S   0.33c ( +1.1 L  +0.5) N     505  --  Q14 R18 M16 F18 G3 F7 R5
+---Black(^)---
+Q14 : T  19.89c W  19.46c S   0.34c ( +1.1 L  +0.5) LCB   18.74c P 94.04% WF 1120.0 PSV    1120 N     499  --  Q14 R18 M16 F18 G3 F7 R5 Q6
+C17 : T   9.64c W  11.57c S  -0.38c ( +0.4 L  +0.0) LCB  -33.82c P  4.94% WF   8.7 PSV       5 N       4  --  C17 F18 Q14 R18
+
+2026-04-17 14:18:04+0900: = Q14
+2026-04-17 14:18:04+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:18:04+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:18:04+0900: Controller: genmove white
+2026-04-17 14:18:04+0900: MoveNum: 29 HASH: D58F016773663A8673EF524F7855357B
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . O . . . . . . . . @ . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . O . X . . . . . X O . .
+15 . . . . . . . . . . . . . . . X O . .
+14 . . . O . . . . . . . . . . . X3X O .
+13 . . . . . . . . . . . . . . . . O2. .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . X1. . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . X . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.0240526
+Root visits: 500
+New playouts: 1
+NN rows: 2
+NN batches: 2
+NN avg batch size: 1
+PV: R18 M16 F18 G3 F7 R5 Q6 O6 D7 D8 C6 B8
+Tree:
+: T -19.87c W -19.48c S  -0.35c ( -1.1 L  -0.5) N     500  --  R18 M16 F18 G3 F7 R5 Q6
+---White(^)---
+R18 : T -19.70c W -19.35c S  -0.34c ( -1.1 L  -0.5) LCB  -20.87c P 82.74% WF 1080.3 PSV    1079 N     484  --  R18 M16 F18 G3 F7 R5 Q6 O6
+C2  : T -22.80c W -21.72c S  -0.57c ( -1.3 L  -0.5) LCB  -31.31c P  5.56% WF  19.1 PSV      18 N       8  --  C2 B2 R18 M16 E2 C1 Q13 P13
+Q18 : T -24.95c W -23.07c S  -0.69c ( -1.4 L  -0.7) LCB  -52.87c P  5.93% WF  12.6 PSV      12 N       5  --  Q18 P18 R18 F3 C2
+S12 : T -31.98c W -30.77c S  -1.21c ( -1.9 L  -1.0) LCB -381.98c P  2.72% WF   2.7 PSV       2 N       1  --  S12
+D7  : T -30.22c W -29.15c S  -1.06c ( -1.8 L  -1.0) LCB -380.22c P  0.98% WF   2.4 PSV       1 N       1  --  D7
+
+2026-04-17 14:18:04+0900: = R18
+2026-04-17 14:18:05+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:18:05+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:18:05+0900: Controller: genmove black
+2026-04-17 14:18:05+0900: MoveNum: 30 HASH: 1D03D27A277376B674B79F3F834B041A
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . O . . . . . . . . O3. .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . O . X . @ . . . X O . .
+15 . . . . . . . . . . . . . . . X O . .
+14 . . . O . . . . . . . . . . . X2X O .
+13 . . . . . . . . . . . . . . . . O1. .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . X . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . X . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.198436
+Root visits: 501
+New playouts: 17
+NN rows: 18
+NN batches: 18
+NN avg batch size: 1
+PV: M16 F18 G3 F7 R5 Q6 O6 D7 D8 C6 B8
+Tree:
+: T  19.57c W  19.22c S   0.34c ( +1.1 L  +0.5) N     501  --  M16 F18 G3 F7 R5 Q6 O6
+---Black(^)---
+M16 : T  20.61c W  20.21c S   0.39c ( +1.1 L  +0.5) LCB   19.33c P 21.03% WF 826.7 PSV     820 N     372  --  M16 F18 G3 F7 R5 Q6 O6 D7
+F3  : T  17.47c W  16.99c S   0.26c ( +1.0 L  +0.4) LCB   14.95c P 33.99% WF 142.3 PSV     132 N      65  --  F3 E8 M16 D7 D9 C2
+G3  : T  17.69c W  16.99c S   0.24c ( +1.0 L  +0.4) LCB   10.97c P  6.01% WF  27.4 PSV      24 N      11  --  G3 C2 B2 E2 C1
+M17 : T  17.82c W  17.79c S   0.24c ( +1.0 L  +0.4) LCB   13.43c P  4.66% WF  52.2 PSV      20 N      22  --  M17 F18 E18 D18 F3 D7
+G7  : T  14.85c W  14.31c S   0.01c ( +0.7 L  +0.2) LCB    0.41c P  6.28% WF  16.8 PSV      13 N       7  --  G7 D7 D8 E8
+G18 : T  13.15c W  13.02c S  -0.11c ( +0.6 L  +0.2) LCB  -30.51c P  5.03% WF   8.7 PSV       8 N       4  --  G18 E18 J18 J17
+P12 : T  17.96c W  17.69c S   0.29c ( +1.0 L  +0.3) LCB  -55.87c P  1.69% WF   8.1 PSV       7 N       3  --  P12 H14
+G2  : T  11.65c W  12.34c S  -0.14c ( +0.6 L  +0.2) LCB -137.35c P  3.11% WF   5.1 PSV       4 N       2  --  G2 D7
+E7  : T  15.13c W  16.25c S   0.16c ( +0.9 L  +0.4) LCB -133.89c P  1.85% WF   4.8 PSV       4 N       2  --  E7 C2
+H15 : T  10.27c W  13.84c S  -0.03c ( +0.7 L  +0.2) LCB  -19.95c P  2.41% WF  11.8 PSV       3 N       6  --  H15 G15 H17 J17
+
+2026-04-17 14:18:05+0900: = M16
+2026-04-17 14:18:06+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:18:06+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:18:06+0900: Controller: genmove white
+2026-04-17 14:18:06+0900: MoveNum: 31 HASH: FF85EE9F790CDB63DA30DA1FDB868FCE
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . @ . O . . . . . . . . O2. .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . O . X . X3. . . X O . .
+15 . . . . . . . . . . . . . . . X O . .
+14 . . . O . . . . . . . . . . . X1X O .
+13 . . . . . . . . . . . . . . . . O . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . X . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . X . . . . . . . X . . .
+ 3 . . X O . . . . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.709339
+Root visits: 505
+New playouts: 133
+NN rows: 121
+NN batches: 41
+NN avg batch size: 2.95122
+PV: F18 G3 F7 H7 D7 D8 C6 B8 E8 D9 C2 R5 Q6
+Tree:
+: T -21.45c W -20.89c S  -0.41c ( -1.2 L  -0.5) N     505  --  F18 G3 F7 H7 D7 D8 C6
+---White(^)---
+F18 : T -20.43c W -19.99c S  -0.33c ( -1.1 L  -0.5) LCB  -21.74c P 14.27% WF 804.5 PSV     798 N     373  --  F18 G3 F7 H7 D7 D8 C6 B8
+D7  : T -22.67c W -22.11c S  -0.51c ( -1.3 L  -0.5) LCB  -25.53c P 18.03% WF 114.3 PSV      98 N      53  --  D7 D8 E8 E9 F8 D6 E7 E6
+Q13 : T -24.58c W -23.40c S  -0.70c ( -1.5 L  -0.6) LCB  -29.15c P 15.20% WF  50.1 PSV      46 N      22  --  Q13 P13 P12 O12 O13 P14 P11
+H14 : T -28.67c W -27.59c S  -0.95c ( -1.7 L  -0.8) LCB  -38.06c P 26.07% WF  37.9 PSV      40 N      17  --  H14 C17 E18 B15 C15
+C2  : T -25.26c W -23.74c S  -0.69c ( -1.4 L  -0.6) LCB  -31.13c P 11.66% WF  31.8 PSV      31 N      14  --  C2 B2 E2 C1 F18 G2 D7
+F7  : T -22.05c W -21.45c S  -0.54c ( -1.3 L  -0.5) LCB  -26.45c P  2.31% WF  37.6 PSV      16 N      18  --  F7 F18 G15 C17 D17 E14
+H2  : T -27.61c W -27.56c S  -0.98c ( -1.7 L  -0.7) LCB -102.55c P  3.34% WF   6.6 PSV       6 N       3  --  H2 F3
+E8  : T -27.34c W -25.36c S  -0.89c ( -1.7 L  -0.7) LCB -180.57c P  1.59% WF   4.4 PSV       3 N       2  --  E8 F18
+R4  : T -26.92c W -25.99c S  -0.93c ( -1.7 L  -0.7) LCB -376.92c P  0.99% WF   2.5 PSV       1 N       1  --  R4
+S4  : T -27.99c W -26.91c S  -1.08c ( -1.9 L  -0.8) LCB -377.99c P  0.87% WF   2.5 PSV       1 N       1  --  S4
+
+2026-04-17 14:18:06+0900: = F18
+2026-04-17 14:18:07+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:18:07+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:18:07+0900: Controller: genmove black
+2026-04-17 14:18:07+0900: MoveNum: 32 HASH: 20601BD0F4A7D55725AD58B77A458A9A
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . O3. O . . . . . . . . O1. .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . O . X . X2. . . X O . .
+15 . . . . . . . . . . . . . . . X O . .
+14 . . . O . . . . . . . . . . . X X O .
+13 . . . . . . . . . . . . . . . . O . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . X . . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . X . . . . . . . X . . .
+ 3 . . X O . . @ . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.649492
+Root visits: 505
+New playouts: 132
+NN rows: 110
+NN batches: 38
+NN avg batch size: 2.89474
+PV: G3 D7 D8 C6 B8 E8 D9 C2 B2 E2 C1 Q13 H6 P6 G8 S4
+Tree:
+: T  20.64c W  20.10c S   0.36c ( +1.1 L  +0.5) N     505  --  G3 D7 D8 C6 B8 E8 D9
+---Black(^)---
+G3  : T  21.95c W  21.30c S   0.43c ( +1.2 L  +0.5) LCB   20.48c P 20.65% WF 718.8 PSV     711 N     345  --  G3 D7 D8 C6 B8 E8 D9 C2
+F3  : T  18.25c W  17.94c S   0.24c ( +1.0 L  +0.4) LCB   15.40c P 34.86% WF 123.2 PSV     113 N      63  --  F3 C2 B2 E2 F5 D7 D8 C6
+R5  : T  18.16c W  17.83c S   0.20c ( +0.9 L  +0.4) LCB   15.35c P 15.24% WF  97.7 PSV      48 N      43  --  R5 Q6 O6 D7 D8 C6 B8 E8
+E18 : T  18.07c W  17.99c S   0.23c ( +1.0 L  +0.4) LCB   14.40c P  6.77% WF  74.0 PSV      21 N      33  --  E18 D18 G3 D7 D8 C6 B8 E8
+G2  : T  16.67c W  15.87c S   0.04c ( +0.8 L  +0.3) LCB    9.29c P  8.33% WF  22.2 PSV      19 N      10  --  G2 D7 D8 C6 B8 E8
+D13 : T  16.47c W  16.05c S   0.12c ( +0.9 L  +0.3) LCB  -26.71c P  3.00% WF   9.0 PSV       6 N       4  --  D13 C14 E18
+E7  : T  15.95c W  15.50c S  -0.04c ( +0.7 L  +0.3) LCB  -57.93c P  1.93% WF   6.3 PSV       4 N       3  --  E7 C2 B2
+G7  : T  10.49c W  10.89c S  -0.40c ( +0.3 L  +0.1) LCB -339.51c P  2.12% WF   2.2 PSV       2 N       1  --  G7
+H6  : T  11.83c W  12.12c S  -0.29c ( +0.5 L  +0.1) LCB -338.17c P  1.18% WF   2.2 PSV       1 N       1  --  H6
+S5  : T  14.66c W  14.75c S  -0.09c ( +0.6 L  +0.3) LCB -335.34c P  1.06% WF   2.4 PSV       1 N       1  --  S5
+
+2026-04-17 14:18:07+0900: = G3
+2026-04-17 14:18:08+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:18:08+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:18:08+0900: Controller: genmove white
+2026-04-17 14:18:09+0900: MoveNum: 33 HASH: 37D4846ED7A92BEA19E4E575186A849B
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . O2. O . . . . . . . . O . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . O . X . X1. . . X O . .
+15 . . . . . . . . . . . . . . . X O . .
+14 . . . O . . . . . . . . . . . X X O .
+13 . . . . . . . . . . . . . . . . O . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . X @ . . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . X . . . . . . . X . . .
+ 3 . . X O . . X3. . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.825231
+Root visits: 505
+New playouts: 160
+NN rows: 141
+NN batches: 48
+NN avg batch size: 2.9375
+PV: D7 D8 C6 B8 E8 D9 C2 B2 E2 C1 Q13 H6 P6 G8 S4 D2 G5
+Tree:
+: T -21.70c W -21.25c S  -0.37c ( -1.2 L  -0.5) N     505  --  D7 D8 C6 B8 E8 D9 C2
+---White(^)---
+D7  : T -21.07c W -20.86c S  -0.32c ( -1.1 L  -0.5) LCB  -22.95c P 35.27% WF 594.6 PSV     591 N     298  --  D7 D8 C6 B8 E8 D9 C2 B2
+F7  : T -22.12c W -21.44c S  -0.42c ( -1.2 L  -0.6) LCB  -24.11c P 37.57% WF 329.2 PSV     273 N     160  --  F7 H7 Q13 E7 C2 B2 E2 F3
+C2  : T -23.46c W -22.46c S  -0.51c ( -1.3 L  -0.6) LCB  -26.05c P 15.24% WF  87.4 PSV      64 N      41  --  C2 B2 F7 H7 D7 D8 C6 E7
+E8  : T -30.18c W -28.01c S  -0.92c ( -1.7 L  -0.9) LCB  -58.58c P  7.26% WF   9.8 PSV       9 N       5  --  E8 E7 C2 B2
+
+2026-04-17 14:18:09+0900: = D7
+2026-04-17 14:18:09+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:18:09+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:18:09+0900: Controller: genmove black
+2026-04-17 14:18:10+0900: MoveNum: 34 HASH: 819F10B48B4CE2C7BF053E263FB42FDD
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . O1. O . . . . . . . . O . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . O . X . X . . . X O . .
+15 . . . . . . . . . . . . . . . X O . .
+14 . . . O . . . . . . . . . . . X X O .
+13 . . . . . . . . . . . . . . . . O . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . @ . . . . . . . . . . . . . . .
+ 7 . . X O3. . . . . . . . . . . . . . .
+ 6 . X . . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . X . . . . . . . X . . .
+ 3 . . X O . . X2. . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 1.03414
+Root visits: 504
+New playouts: 206
+NN rows: 177
+NN batches: 60
+NN avg batch size: 2.95
+PV: D8 C6 B8 E8 D9 C2 B2 E2 C1 Q13 E7 F7 D6 E6 D7 G6 F5
+Tree:
+: T  20.52c W  20.45c S   0.33c ( +1.1 L  +0.5) N     504  --  D8 C6 B8 E8 D9 C2 B2
+---Black(^)---
+D8  : T  20.78c W  20.70c S   0.35c ( +1.1 L  +0.5) LCB   19.05c P 78.59% WF 820.5 PSV     819 N     428  --  D8 C6 B8 E8 D9 C2 B2 E2
+E18 : T  19.66c W  19.65c S   0.28c ( +1.0 L  +0.4) LCB   15.67c P 11.46% WF 133.9 PSV      65 N      70  --  E18 D18 D8 C6 B8 E8 D9 R4
+R5  : T  12.45c W  11.85c S  -0.25c ( +0.5 L  +0.1) LCB  -30.97c P  5.64% WF   9.0 PSV       8 N       4  --  R5 D8 Q6
+D13 : T   9.35c W   9.80c S  -0.45c ( +0.3 L  +0.0) LCB -340.65c P  2.42% WF   2.2 PSV       2 N       1  --  D13
+
+2026-04-17 14:18:10+0900: = D8
+2026-04-17 14:18:11+0900: Controller: kata-analyze white interval 1000000 maxVisits 200
+2026-04-17 14:18:11+0900: ? Could not parse analyze arguments or arguments out of range: 'white interval 1000000 maxVisits 200'
+2026-04-17 14:18:11+0900: Controller: genmove white
+2026-04-17 14:18:11+0900: MoveNum: 35 HASH: 43A39DBE706C6FEDC686D9DD809D2097
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . O . O . . . . . . . . O . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . O . X . X . . . X O . .
+15 . . . . . . . . . . . . . . . X O . .
+14 . . . O . . . . . . . . . . . X X O .
+13 . . . . . . . . . . . . . . . . O . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . X3. . . . . . . . . . . . . . .
+ 7 . . X O2. . . . . . . . . . . . . . .
+ 6 . X @ . . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . X . . . . . . . X . . .
+ 3 . . X O . . X1. . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.420362
+Root visits: 505
+New playouts: 77
+NN rows: 72
+NN batches: 24
+NN avg batch size: 3
+PV: C6 B8 E8 D9 R4 R3 S3 R5 S4 Q6 Q3 P3 R2 H7 C2 B2 E2 C1 P2
+Tree:
+: T -20.57c W -20.53c S  -0.35c ( -1.1 L  -0.5) N     505  --  C6 B8 E8 D9 R4 R3 S3
+---White(^)---
+C6  : T -20.24c W -20.26c S  -0.33c ( -1.1 L  -0.4) LCB  -22.00c P 73.92% WF 914.7 PSV     913 N     482  --  C6 B8 E8 D9 R4 R3 S3 R5
+C2  : T -27.16c W -26.13c S  -0.80c ( -1.5 L  -0.7) LCB  -34.00c P 14.05% WF  27.5 PSV      25 N      14  --  C2 B2 E2 C1 E7 E8
+E7  : T -26.85c W -25.04c S  -0.76c ( -1.5 L  -0.7) LCB  -56.71c P  6.24% WF  11.7 PSV      11 N       5  --  E7 H7 E8
+E8  : T -31.05c W -29.46c S  -1.13c ( -1.9 L  -0.9) LCB -112.31c P  4.24% WF   5.0 PSV       5 N       3  --  E8 D6 E7
+
+2026-04-17 14:18:11+0900: = C6
+2026-04-17 14:18:12+0900: Controller: kata-analyze black interval 1000000 maxVisits 200
+2026-04-17 14:18:12+0900: ? Could not parse analyze arguments or arguments out of range: 'black interval 1000000 maxVisits 200'
+2026-04-17 14:18:12+0900: Controller: genmove black
+2026-04-17 14:18:12+0900: MoveNum: 36 HASH: 15CE51A3DBD0A65B7C84617DA296720D
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . O . O . . . . . . . . O . .
+17 . . . . O X . . . . . . . . . X O . .
+16 . . . O . X . O . X . X . . . X O . .
+15 . . . . . . . . . . . . . . . X O . .
+14 . . . O . . . . . . . . . . . X X O .
+13 . . . . . . . . . . . . . . . . O . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . @ . X2. . . . . . . . . . . . . . .
+ 7 . . X O1. . . . . . . . . . . . . . .
+ 6 . X O3. . . . . . . . . . . . . O . .
+ 5 . . . O . . . . . . . . . . . . . . .
+ 4 . . X O . . . X . . . . . . . X . . .
+ 3 . . X O . . X . . . . . . X . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koPOSITIONALscoreAREAtaxNONEsui1komi6.5
+Time taken: 0.187541
+Root visits: 501
+New playouts: 19
+NN rows: 17
+NN batches: 17
+NN avg batch size: 1
+PV: B8 E8 D9 R4 R3 S3 R5 S4 Q6 Q3 P3 R2 H7 C2 B2 E2 C1 P2 O2
+Tree:
+: T  20.17c W  20.20c S   0.34c ( +1.1 L  +0.4) N     501  --  B8 E8 D9 R4 R3 S3 R5
+---Black(^)---
+B8  : T  20.44c W  20.45c S   0.36c ( +1.1 L  +0.5) LCB   18.70c P 81.95% WF 918.8 PSV     918 N     487  --  B8 E8 D9 R4 R3 S3 R5 S4
+C8  : T   9.75c W  10.49c S  -0.40c ( +0.3 L  +0.1) LCB   -5.63c P 11.49% WF  13.6 PSV      13 N       7  --  C8 B5 C5 D6 B4
+B7  : T  11.30c W  11.11c S  -0.35c ( +0.4 L  +0.1) LCB  -64.31c P  2.73% WF   5.7 PSV       3 N       3  --  B7 C2
+E7  : T   4.41c W   8.57c S  -0.46c ( +0.3 L  +0.1) LCB  -70.60c P  3.16% WF   4.1 PSV       2 N       3  --  E7 B5 C5
+
+2026-04-17 14:18:12+0900: = B8
